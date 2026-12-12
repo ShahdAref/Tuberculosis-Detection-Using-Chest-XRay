@@ -56,6 +56,17 @@ The source filename suggests a normal lung, but its true label has not been veri
 
 These illustrative outputs are not an additional test-set evaluation. Heatmaps highlight model activations or attribution, not confirmed disease locations. Some responses appear near image borders, which warrants investigation of possible shortcut learning. The original software can fall back to an activation map when gradients are unavailable; the screenshots alone cannot establish which method was used. Softmax scores are not calibrated clinical probabilities.
 
+## Pretrained Model
+
+Download the pretrained CNN model from the link below:
+
+[Download Pretrained Model](https://github.com/ShahdAref/Tuberculosis-Detection-Using-Chest-XRay/releases/download/v1.0.0/best_tb_model.keras)
+
+Place the downloaded model in the project root directory.
+
+To launch the application, run:
+
+python testing.py
 ## Project structure
 ```text
 ├── training.py
